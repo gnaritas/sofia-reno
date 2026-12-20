@@ -91,6 +91,12 @@ blockquote cite{display:block;font-style:normal;font-size:.9rem;color:#6a5f50;ma
 
 /* footer */
 .footline{background:var(--ink);color:var(--cream-dim);border-top:2px solid var(--brass);padding:34px 0;font-size:.95rem}
+/* fleet inject-block alignment overrides (higher specificity than the GPHOTOS inline style):
+   gallery grid aligns to the .wrap content column (1040 - 2*22 = 996), hero band text
+   aligns to the same column at wide viewports. */
+section.gph-sec{padding:36px 22px}
+main .gph-grid{max-width:996px}
+.hero .band{padding-left:max(22px, calc((100% - 1040px)/2 + 22px));padding-right:max(22px, calc((100% - 1040px)/2 + 22px))}
 .footline .wrap{display:flex;flex-direction:column;gap:8px}
 .footline strong{color:var(--cream);letter-spacing:.14em;text-transform:uppercase;font-weight:normal}
 .footline a{color:var(--brass);text-decoration:none}
