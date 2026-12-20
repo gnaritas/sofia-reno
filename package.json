@@ -1,0 +1,9 @@
+{
+ "name": "sofia-reno",
+ "version": "1.0.0",
+ "description": "Sofia \u2014 contemporary American fine dining, 1470 S Virginia St, Reno NV \u2014 static site + contact relay",
+ "main": "server.js",
+ "scripts": {
+  "start": "node server.js"
+ }
+}

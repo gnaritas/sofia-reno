@@ -1,0 +1,38 @@
+{
+ "slug": "sofia-reno",
+ "biz": "Sofia",
+ "detail_name": "Sofia",
+ "matched_name": "Sofia",
+ "matched_addr": "1470 S Virginia St, Reno, NV 89502",
+ "fid": "0x809941006cdc30cb:0x9f4212a64a490bc9",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-20T08:11:35-0800",
+ "count": 3,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh44GB3_n6nMA25a9jjfsLm6e1yXG2GBIJSDEVwFAWakCQNbfBEqCIsRCfhb1idetK9afo8FReliVRSfUApLxqNyC7J9iJKKqmh0PYlJnTogTsNTScMPlv_CVxt9k1GpL695Tt92UXzruo=w900-h675-p-k-no",
+   "bytes": 119223,
+   "w": 900,
+   "h": 675,
+   "sha256": "425f06227b3bd02a"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBGcQWHitRtzcwjWQGo_-vyTWOa02ADIgtE-nhDGzEs-QDN04-vVKI60OIqxFlTiNPHBTPKT2TkpIloqO8Up77eLOJCTsZm3vksr6Ys-2I3cKlhw3qvlk8IQ7SJ4VD5tqXvFNkZpEfklpx=w900-h675-p-k-no",
+   "bytes": 74722,
+   "w": 900,
+   "h": 675,
+   "sha256": "bf9d864ac26632ab"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhzUPTpvGrRg5K7BM49VUkSIYdRlVH9T45M6svFG17ONu3AHLF1GcNU0Eguhmsw4bwTsqRIXcAr6hDnJj8e_b9A86a-Sv_M2oUAHxdH03lwegnVyBbX9VWpcE27qj7oIj0kM4ZXXP5YiXw=w900-h675-p-k-no",
+   "bytes": 145246,
+   "w": 900,
+   "h": 675,
+   "sha256": "81a0be5ba2df020d"
+  }
+ ],
+ "photos_available_on_listing": 3
+}
