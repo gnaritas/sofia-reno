@@ -71,7 +71,9 @@ blockquote cite{display:block;font-style:normal;font-size:.9rem;color:#6a5f50;ma
 .map iframe{width:100%;height:380px;border:0;display:block}
 .factlist{list-style:none;margin-top:14px}
 .factlist li{padding:8px 0;border-bottom:1px dotted var(--line)}
+.factlist li:last-child{border-bottom:0}
 .factlist b{font-weight:normal;color:var(--brass-deep);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;font-family:Verdana,Geneva,sans-serif;display:block}
+.footline a{white-space:nowrap}
 
 /* forms */
 .cform{background:#fff;border:1px solid var(--line);padding:26px;margin-top:20px;max-width:640px}
