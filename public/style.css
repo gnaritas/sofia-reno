@@ -97,6 +97,17 @@ blockquote cite{display:block;font-style:normal;font-size:.9rem;color:#6a5f50;ma
 section.gph-sec{padding:36px 22px}
 main .gph-grid{max-width:996px}
 .hero .band{padding-left:max(22px, calc((100% - 1040px)/2 + 22px));padding-right:max(22px, calc((100% - 1040px)/2 + 22px))}
+/* mobile polish (sweep 2026-12-20): nav fits one row, gallery orphan spans full width,
+   CTA buttons stack with breathing room, brand tightens */
+@media (max-width:640px){
+  .brand{font-size:1.2rem}
+  .main .wrap{gap:14px}
+  .main a{font-size:.8rem}
+  .ctaband .btn{display:block;margin:10px auto 0;max-width:300px}
+}
+@media (max-width:700px){
+  main .gph-grid figure:last-child{grid-column:1/-1}
+}
 .footline .wrap{display:flex;flex-direction:column;gap:8px}
 .footline strong{color:var(--cream);letter-spacing:.14em;text-transform:uppercase;font-weight:normal}
 .footline a{color:var(--brass);text-decoration:none}
